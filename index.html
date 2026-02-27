@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guide Élevage — Dofus 3.5</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Sidebar Navigation (Left) -->
+    <aside class="sidebar-nav">
+        <div class="sidebar-header">
+            <h3>Table des Matières</h3>
+        </div>
+
+        <div class="search-box">
+            <input type="text" placeholder="Rechercher...">
+            <span class="shortcut">Ctrl K</span>
+        </div>
+
+        <div class="tags">
+            <span class="tag tag-new">Nouveau</span>
+            <span class="tag tag-capture">Capture</span>
+            <span class="tag tag-repro">Repro</span>
+            <span class="tag tag-enclos">Enclos</span>
+        </div>
+
+        <nav class="nav-menu">
+            <a href="#intro" class="nav-item active">
+                <span class="nav-icon">📖</span>
+                <span class="nav-title">Introduction</span>
+            </a>
+
+            <a href="#types-montures" class="nav-item">
+                <span class="nav-icon">🐴</span>
+                <span class="nav-title">Types de montures</span>
+            </a>
+
+            <a href="#capture" class="nav-item">
+                <span class="nav-icon">🎯</span>
+                <span class="nav-title">Capture</span>
+            </a>
+
+            <a href="#enclos" class="nav-item">
+                <span class="nav-icon">🖥️</span>
+                <span class="nav-title">Enclos</span>
+            </a>
+
+            <a href="#interface" class="nav-item">
+                <span class="nav-icon">🐴</span>
+                <span class="nav-title">interface</span>
+            </a>
+
+            <a href="#accouplement" class="nav-item">
+                <span class="nav-icon">💕</span>
+                <span class="nav-title">Accouplement</span>
+            </a>
+
+            <a href="#extraction" class="nav-item">
+                <span class="nav-icon">💎</span>
+                <span class="nav-title">Extraction</span>
+            </a>
+
+            <a href="#clonage" class="nav-item">
+                <span class="nav-icon">🧬</span>
+                <span class="nav-title">Clonage</span>
+            </a>
+
+            <a href="#geneton" class="nav-item">
+                <span class="nav-icon">🧪</span>
+                <span class="nav-title">Généton</span>
+            </a>
+
+            <a href="#geneton" class="nav-item">
+                <span class="nav-icon">🧪</span>
+                <span class="nav-title">Leveling</span>
+            </a>
+
+            <a href="#opti" class="nav-item">
+                <span class="nav-icon">⚡</span>
+                <span class="nav-title">Optimisation</span>
+            </a>
+
+            <a href="#calculateur" class="nav-item">
+                <span class="nav-icon">🧮</span>
+                <span class="nav-title">Calculateur</span>
+            </a>
+        </nav>
+    </aside>
+
+    <!-- Main Content (Center) -->
+    <main class="main-content">
+        <header class="content-header">
+            <h1>🐉 Guide Élevage — Dofus 3.5</h1>
+            <p class="subtitle">La refonte complète de l'élevage : nouveau métier, montures objets, enclos repensés, capture, reproduction, extraction, clonage et génétons.</p>
+            <button class="like-btn">
+                <span>♡</span> 0
+            </button>
+        </header>
+
+        <!-- Feature Cards -->
+        <div class="feature-cards">
+            <div class="feature-card">
+                <span class="card-icon">🎒</span>
+                <h3>Montures = Objets</h3>
+                <p>Équipables, transférables, dans les panoplies</p>
+            </div>
+            <div class="feature-card">
+                <span class="card-icon">🎯</span>
+                <h3>Capture 100%</h3>
+                <p>Pas de RNG, filets en consommable</p>
+            </div>
+            <div class="feature-card">
+                <span class="card-icon">⚡</span>
+                <h3>Repro instantanée</h3>
+                <p>Plus d'attente, en un clic</p>
+            </div>
+            <div class="feature-card">
+                <span class="card-icon">🔧</span>
+                <h3>Métier Éleveur</h3>
+                <p>Nouveau métier dédié</p>
+            </div>
+        </div>
+
+        <!-- Introduction -->
+        <section id="intro" class="content-section">
+            <div class="section-label">
+                <span class="section-icon">📖</span>
+                <span>INTRODUCTION</span>
+            </div>
+            <h2>Introduction</h2>
+            <p>L'élevage est un métier à part entière qui prend pas mal de temps, mais qui peut se faire en parallèle du farm classique. Cela demandera un minimum de connaissances pour optimiser tout ça et donc avoir une meilleure rentabilité.</p>
+
+            <h3>Qu'est-ce que l'élevage et pourquoi le faire ?</h3>
+            <p>L'élevage permet de gérer <strong>3 types de montures</strong>, à savoir les <strong>Dragodindes</strong>, les <strong>Muldos</strong> et les <strong>Volkornes</strong>. Les montures sont des objets classiques comme les autres équipements, qui peuvent monter jusqu'au <strong>niveau 200</strong> et vous apportent des caractéristiques supplémentaires.</p>
+            <p>Chaque type de monture fonctionne avec un système de génération allant de la <strong>génération 1 à 10</strong> (on y reviendra).</p>
+
+            <div class="image-gallery">
+                <img src="img/dragodindes.png" alt="Dragodindes">
+                <img src="img/muldos.png" alt="Muldo">
+                <img src="img/volkorne.png" alt="Volkorne">
+            </div>
+        </section>
+
+        <!-- Types de montures -->
+        <section id="types-montures" class="content-section">
+            <div class="section-label">
+                <span class="section-icon">🐴</span>
+                <span>TYPES DE MONTURES</span>
+            </div>
+            <h2>Types de montures</h2>
+            <p>Il y a donc <strong>3 types de montures</strong> qui apportent chacune des statistiques différentes. Chaque type de monture donne un bonus sur <strong>2 à 3 caractéristiques</strong>, dont une qui sera commune à tout le type — par exemple les Volkornes, qui donneront toujours <strong>1 PA</strong>.</p>
+
+            <div class="mount-cards">
+                <div class="mount-card">
+                    <div class="mount-card-header">
+                        <span class="mount-icon">🐉</span>
+                        <h3>Dragodindes</h3>
+                    </div>
+                    <p class="stat-commune">Stat commune : <strong>Vitalité</strong></p>
+                    <ul class="stat-list">
+                        <li>Initiative</li>
+                        <li>Invocation</li>
+                        <li>Soins</li>
+                        <li>Puissance</li>
+                        <li>Agilité</li>
+                        <li>Chance</li>
+                        <li>Force</li>
+                        <li>Intelligence</li>
+                        <li>Prospection</li>
+                        <li>Critique</li>
+                        <li>Portée</li>
+                        <li>Résistance <span class="special">(spéciale)</span></li>
+                        <li>Renvoi <span class="special">(spéciale)</span></li>
+                    </ul>
+                </div>
+                <div class="mount-card">
+                    <div class="mount-card-header">
+                        <span class="mount-icon">🦌</span>
+                        <h3>Muldos</h3>
+                    </div>
+                    <p class="stat-commune">Stat commune : <strong>1 PM</strong></p>
+                    <ul class="stat-list">
+                        <li>% Résistance Air</li>
+                        <li>% Résistance Eau</li>
+                        <li>% Résistance Terre</li>
+                        <li>% Résistance Feu</li>
+                        <li>Puissance</li>
+                        <li>Tacle</li>
+                        <li>Fuite</li>
+                        <li>Esquive PA</li>
+                        <li>Esquive PM</li>
+                        <li>Critique</li>
+                        <li>Dommages Critiques</li>
+                        <li>Dommages Terre</li>
+                        <li>Dommages Feu</li>
+                        <li>Dommages Eau</li>
+                        <li>Dommages Air</li>
+                    </ul>
+                </div>
+                <div class="mount-card">
+                    <div class="mount-card-header">
+                        <span class="mount-icon">🦬</span>
+                        <h3>Volkornes</h3>
+                    </div>
+                    <p class="stat-commune">Stat commune : <strong>1 PA</strong></p>
+                    <ul class="stat-list">
+                        <li>Agilité</li>
+                        <li>Chance</li>
+                        <li>Force</li>
+                        <li>Intelligence</li>
+                        <li>Dommages Poussée</li>
+                        <li>Résistances Poussée</li>
+                        <li>Retrait PA</li>
+                        <li>Retrait PM</li>
+                        <li>Résistances Critiques</li>
+                        <li>Critique</li>
+                        <li>Vitalité</li>
+                        <li>% Résistance Air</li>
+                        <li>% Résistance Eau</li>
+                        <li>% Résistance Feu</li>
+                        <li>% Résistance Terre</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="info-box">
+                <span class="info-icon">💡</span>
+                <p>Les deux dragodindes spéciales s'achètent auprès de <strong>Flipiline</strong> à la foire du Trool en <strong>[-11,-37]</strong> contre <strong>12 000 x Trooloton</strong> chacune.</p>
+            </div>
+        </section>
+
+        <!-- Capture -->
+        <section id="capture" class="content-section">
+            <div class="section-label">
+                <span class="section-icon">🎯</span>
+                <span>CAPTURE</span>
+            </div>
+            <h2>Capture</h2>
+            <p>Pour commencer un élevage, il vous faut des montures, et pour avoir des montures, il vous faut des <strong>filets de capture</strong>. Il existe <strong>4 types de filets</strong> qui se débloquent en fonction de votre niveau de métier. Ces filets sont des consommables, comme des pierres d'âmes, qui vous donnent un nouveau sort une fois équipés : <strong>« Apprivoisement de monture »</strong>. Ce sort coûte <strong>1 PA</strong> et aura un effet différent en fonction du type de filet que vous aurez équipé. La capture est à <strong>100% de réussite</strong> si les conditions sont remplies et vous donnera des montures de <strong>génération 1</strong> et level 1 avec des stats aléatoires.</p>
+
+            <div class="filet-types-list">
+                <div class="filet-type-item">
+                    <span class="filet-type-name">Filet de capture universel</span>
+                    <span class="filet-type-desc">Capture la monture ciblée.</span>
+                </div>
+                <div class="filet-type-item">
+                    <span class="filet-type-name">Filet multiplicateur</span>
+                    <span class="filet-type-desc">Capture la monture ciblée et la duplique.</span>
+                </div>
+                <div class="filet-type-item">
+                    <span class="filet-type-name">Filet renforcé</span>
+                    <span class="filet-type-desc">Capture toutes les montures dans une zone cercle de rayon 3.</span>
+                </div>
+                <div class="filet-type-item">
+                    <span class="filet-type-name">Filet multiplicateur renforcé</span>
+                    <span class="filet-type-desc">Capture toutes les montures dans une zone cercle de rayon 3 et les duplique.</span>
+                </div>
+            </div>
+            <p>Chaque type de monture a une zone spéciale où on peut les trouver et donc les capturer. Vous ne pourrez cependant trouver que des montures de <strong>génération 1</strong>.</p>
+            <div class="capture-cards-simple">
+                <!-- Carte Dragodindes -->
+                <div class="capture-card-simple">
+                    <div class="capture-card-image">
+                        <span class="placeholder-icon">🖼️</span>
+                    </div>
+                    <div class="capture-card-content">
+                        <h3>🐉 Dragodindes</h3>
+                        <p class="capture-location">Territoire des dragodindes sauvages</p>
+                        <ul class="filet-list">
+                            <li><strong>Dragodinde Amande</strong> - Niveau 62-70</li>
+                            <li><strong>Dragodinde Rousse</strong> - Niveau 62-70</li>
+                            <li><strong>Dragodinde Dorée</strong> - Niveau 62-70</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Carte Muldos -->
+                <div class="capture-card-simple">
+                    <div class="capture-card-image">
+                        <span class="placeholder-icon">🖼️</span>
+                    </div>
+                    <div class="capture-card-content">
+                        <h3>🦌 Muldos</h3>
+                        <p class="capture-location">Bassin des Muldos</p>
+                        <ul class="filet-list">
+                            <li><strong>Muldo Ebène</strong> - Niveau 62-70</li>
+                            <li><strong>Muldo Indigo</strong> - Niveau 62-70</li>
+                            <li><strong>Muldo Pourpre</strong> - Niveau 62-70</li>
+                            <li><strong>Muldo Orchidée</strong> - Niveau 62-70</li>
+                            <li><strong>Muldo Doré</strong> - Niveau 62-70</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Carte Volkornes -->
+                <div class="capture-card-simple">
+                    <div class="capture-card-image">
+                        <span class="placeholder-icon">🖼️</span>
+                    </div>
+                    <div class="capture-card-content">
+                        <h3>🦬 Volkornes</h3>
+                        <p class="capture-location">Haras de Brâkmar</p>
+                        <ul class="filet-list">
+                            <li><strong>Volkorne Ebène</strong> - Niveau 62-70</li>
+                            <li><strong>Volkorne Indigo</strong> - Niveau 62-70</li>
+                            <li><strong>Volkorne Pourpre</strong> - Niveau 62-70</li>
+                            <li><strong>Volkorne Orchidée</strong> - Niveau 62-70</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="info-box">
+                <span class="info-icon">💡</span>
+                <p>Si une autre personne qui est dans votre combat souhaite aussi capturer durant ce dernier, elle ne pourra pas capturer les montures sur lesquelles vous avez lancé votre sort. Une même monture ne peut pas être capturée par plusieurs personnages dans le même combat.</p>
+            </div>
+        </section>
+
+        <!-- Enclos -->
+        <section id="enclos" class="content-section">
+            <div class="section-label">
+                <span class="section-icon">🖥️</span>
+                <span>ENCLOS</span>
+            </div>
+            <h2>Enclos</h2>
+            <p>Maintenant que vous avez des montures, il faudra les mettre dans un enclos. Vous avez <strong>6 enclos</strong> à votre disposition qui se débloquent en fonction de votre niveau du métier d'éleveur. Chaque enclos dispose de <strong>10 places maximum</strong>. L'étable est liée au personnage, donc accessible peu importe l'enclos. Tous les enclos sont pareils, c'est-à-dire qu'il n'y a pas de bonus appliqués pour les enclos de plus haut niveau.</p>
+
+            <div class="enclos-cards">
+                <div class="enclos-card">
+                    <span class="enclos-level">Niv. 1</span>
+                    <h3>Enclos du débutant</h3>
+                    <span class="enclos-coords">[-18,0]</span>
+                </div>
+                <div class="enclos-card">
+                    <span class="enclos-level">Niv. 40</span>
+                    <h3>Enclos du novice</h3>
+                    <span class="enclos-coords">[-19,0]</span>
+                </div>
+                <div class="enclos-card">
+                    <span class="enclos-level">Niv. 80</span>
+                    <h3>Enclos de l'apprenti</h3>
+                    <span class="enclos-coords">[-20,0]</span>
+                </div>
+                <div class="enclos-card">
+                    <span class="enclos-level">Niv. 120</span>
+                    <h3>Enclos de l'initié</h3>
+                    <span class="enclos-coords">[-20,2]</span>
+                </div>
+                <div class="enclos-card">
+                    <span class="enclos-level">Niv. 160</span>
+                    <h3>Enclos du vétéran</h3>
+                    <span class="enclos-coords">[-19,2]</span>
+                </div>
+                <div class="enclos-card">
+                    <span class="enclos-level">Niv. 200</span>
+                    <h3>Enclos de maître</h3>
+                    <span class="enclos-coords">[-18,2]</span>
+                </div>
+            </div>
+
+            <p>Au centre de ces enclos se trouvent l'<strong>Atelier des éleveurs</strong> ainsi que l'<strong>Hôtel de vente des créatures</strong>. Vous aurez également en <strong>[-18,1]</strong> les 2 PNJ : <strong>Adèle Vage</strong>, qui vous permet d'acheter des carburants contre de la poussière d'élevage, et <strong>Eugène Éton</strong>, qui vous permet d'échanger vos génétons (on y reviendra).</p>
+
+            <p>L'interface d'élevage est accessible n'importe où en jeu grâce au bouton <strong>Élevage</strong> dans votre menu en jeu ou en appuyant sur le raccourci <strong>« D »</strong> (par défaut). Depuis cette interface, vous pourrez faire certaines actions :</p>
+
+            <ul class="change-list">
+                <li><span class="list-icon">⛽</span> Réapprovisionner vos enclos en carburant</li>
+                <li><span class="list-icon">🎚️</span> Changer les jauges actives de vos enclos</li>
+                <li><span class="list-icon">📥</span> Déposer une monture dans l'étable depuis votre inventaire</li>
+                <li><span class="list-icon">📤</span> Prendre une monture de votre étable pour la mettre dans votre inventaire</li>
+                <li><span class="list-icon">💕</span> Accoupler, extraire ou cloner des montures</li>
+            </ul>
+
+            <div class="warning-box">
+                <span class="warning-icon">⚠️</span>
+                <p>Vous ne pourrez pas déplacer vos montures de l'enclos depuis l'interface. Il faudra être sur la map de l'enclos pour faire cette action.</p>
+            </div>
+        </section>
+
+        <!-- Rendre montable -->
+        <section id="interface" class="content-section">
+            <div class="section-label">
+                <span class="section-icon">🐴</span>
+                <span>INTERFACE</span>
+            </div>
+            <h2>Interface</h2>
+            <p>Contenu à venir...</p>
+        </section>
+
+        <!-- Accouplement -->
+        <section id="accouplement" class="content-section">
+            <div class="section-label">
+                <span class="section-icon">💕</span>
+                <span>ACCOUPLEMENT</span>
+            </div>
+            <h2>Accouplement</h2>
+            <p>Contenu à venir...</p>
+        </section>
+
+        <!-- Extraction -->
+        <section id="extraction" class="content-section">
+            <div class="section-label">
+                <span class="section-icon">💎</span>
+                <span>EXTRACTION</span>
+            </div>
+            <h2>Extraction</h2>
+            <p>Contenu à venir...</p>
+        </section>
+
+        <!-- Clonage -->
+        <section id="clonage" class="content-section">
+            <div class="section-label">
+                <span class="section-icon">🧬</span>
+                <span>CLONAGE</span>
+            </div>
+            <h2>Clonage</h2>
+            <p>Contenu à venir...</p>
+        </section>
+
+        <!-- Généton -->
+        <section id="geneton" class="content-section">
+            <div class="section-label">
+                <span class="section-icon">🧪</span>
+                <span>GÉNÉTON</span>
+            </div>
+            <h2>Généton</h2>
+            <p>Contenu à venir...</p>
+        </section>
+
+        <!-- Optimisation -->
+        <section id="opti" class="content-section">
+            <div class="section-label">
+                <span class="section-icon">⚡</span>
+                <span>OPTIMISATION</span>
+            </div>
+            <h2>Optimisation</h2>
+            <p>Contenu à venir...</p>
+        </section>
+
+        <!-- Calculateur -->
+        <section id="calculateur" class="content-section">
+            <div class="section-label">
+                <span class="section-icon">🧮</span>
+                <span>CALCULATEUR</span>
+            </div>
+            <h2>Calculateur</h2>
+            <p>Contenu à venir...</p>
+        </section>
+    </main>
+
+    <!-- Sidebar Info (Right) -->
+    <aside class="sidebar-info">
+        <div class="help-card">
+            <div class="help-header">
+                <span class="help-avatar">🤖</span>
+                <div>
+                    <h4>Besoin d'aide ?</h4>
+                    <p>Rejoins notre communauté pour poser tes questions et progresser avec d'autres joueurs !</p>
+                </div>
+            </div>
+            <a href="#" class="discord-btn">
+                <span>💬</span> Rejoindre Discord
+                <span class="external-icon">↗</span>
+            </a>
+            <div class="stats">
+                <div class="stat">
+                    <span class="stat-icon">👥</span>
+                    <span>+250 membres actifs</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-icon">⚡</span>
+                    <span>Réponses en moins de 5 min</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="tip-card">
+            <div class="tip-header">
+                <span class="tip-icon">💡</span>
+                <h4>Astuce du jour</h4>
+            </div>
+            <p>Remplis ton enclos au max pour rentabiliser les jauges ! Avec 10 montures, les 10 en profitent simultanément. 🌿</p>
+        </div>
+    </aside>
+</body>
+</html>
