@@ -48,8 +48,13 @@
             </a>
 
             <a href="#interface" class="nav-item">
-                <span class="nav-icon">🐴</span>
-                <span class="nav-title">interface</span>
+                <span class="nav-icon">🖱️</span>
+                <span class="nav-title">Interface</span>
+            </a>
+
+            <a href="#jauges" class="nav-item">
+                <span class="nav-icon">⛽</span>
+                <span class="nav-title">Jauges</span>
             </a>
 
             <a href="#accouplement" class="nav-item">
@@ -57,9 +62,14 @@
                 <span class="nav-title">Accouplement</span>
             </a>
 
-            <a href="#extraction" class="nav-item">
-                <span class="nav-icon">💎</span>
-                <span class="nav-title">Extraction</span>
+            <a href="#generation-cible" class="nav-item">
+                <span class="nav-icon">🎯</span>
+                <span class="nav-title">Génération cible</span>
+            </a>
+
+            <a href="#genealogie" class="nav-item">
+                <span class="nav-icon">🌳</span>
+                <span class="nav-title">Généalogie</span>
             </a>
 
             <a href="#clonage" class="nav-item">
@@ -67,14 +77,29 @@
                 <span class="nav-title">Clonage</span>
             </a>
 
+            <a href="#extraction" class="nav-item">
+                <span class="nav-icon">💎</span>
+                <span class="nav-title">Extraction</span>
+            </a>
+
             <a href="#geneton" class="nav-item">
                 <span class="nav-icon">🧪</span>
                 <span class="nav-title">Généton</span>
             </a>
 
-            <a href="#geneton" class="nav-item">
-                <span class="nav-icon">🧪</span>
+            <a href="#leveling" class="nav-item">
+                <span class="nav-icon">📈</span>
                 <span class="nav-title">Leveling</span>
+            </a>
+
+            <a href="#recap" class="nav-item">
+                <span class="nav-icon">📋</span>
+                <span class="nav-title">Récap</span>
+            </a>
+
+            <a href="#croisements" class="nav-item">
+                <span class="nav-icon">🔀</span>
+                <span class="nav-title">Croisements</span>
             </a>
 
             <a href="#opti" class="nav-item">
@@ -263,7 +288,7 @@
                 <!-- Carte Dragodindes -->
                 <div class="capture-card-simple">
                     <div class="capture-card-image">
-                        <span class="placeholder-icon">🖼️</span>
+                        <img src="./img/zone dragodindes.png" alt="clonage" style="width: 100%; border-radius: 10px; display: block;">
                     </div>
                     <div class="capture-card-content">
                         <h3>🐉 Dragodindes</h3>
@@ -279,7 +304,7 @@
                 <!-- Carte Muldos -->
                 <div class="capture-card-simple">
                     <div class="capture-card-image">
-                        <span class="placeholder-icon">🖼️</span>
+                        <img src="./img/zone muldos.png" alt="clonage" style="width: 100%; border-radius: 10px; display: block;">
                     </div>
                     <div class="capture-card-content">
                         <h3>🦌 Muldos</h3>
@@ -297,7 +322,7 @@
                 <!-- Carte Volkornes -->
                 <div class="capture-card-simple">
                     <div class="capture-card-image">
-                        <span class="placeholder-icon">🖼️</span>
+                        <img src="./img/zone volkorns.png" alt="clonage" style="width: 100%; border-radius: 10px; display: block;">
                     </div>
                     <div class="capture-card-content">
                         <h3>🦬 Volkornes</h3>
@@ -325,7 +350,7 @@
                 <span>ENCLOS</span>
             </div>
             <h2>Enclos</h2>
-            <p>Maintenant que vous avez des montures, il faudra les mettre dans un enclos. Vous avez <strong>6 enclos</strong> à votre disposition qui se débloquent en fonction de votre niveau du métier d'éleveur. Chaque enclos dispose de <strong>10 places maximum</strong>. L'étable est liée au personnage, donc accessible peu importe l'enclos. Tous les enclos sont pareils, c'est-à-dire qu'il n'y a pas de bonus appliqués pour les enclos de plus haut niveau.</p>
+            <p>Maintenant que vous avez des montures, il faudra les mettre dans un enclos. Vous avez <strong>6 enclos</strong> à votre disposition qui se débloquent en fonction de votre niveau du métier d'éleveur. Chaque enclos dispose de <strong>10 places maximum</strong>. L'étable est liée au personnage, donc accessible peu importe l'enclos. Tous les enclos sont pareils, c'est-à-dire qu'il n'y a pas de bonus appliqués pour les enclos de plus haut niveau. À savoir que la zone des enclos n'est pas instanciée ; je vous conseille donc de vous mettre en <strong>mode créa</strong> pour les configurations les plus modestes, ou simplement d'éviter les éventuels lags.</p>
 
             <div class="enclos-cards">
                 <div class="enclos-card">
@@ -378,7 +403,7 @@
             </div>
         </section>
 
-        <!-- Rendre montable -->
+        <!-- Interface -->
         <section id="interface" class="content-section">
             <div class="section-label">
                 <span class="section-icon">🐴</span>
@@ -388,6 +413,88 @@
             <p>Contenu à venir...</p>
         </section>
 
+        <!-- Jauges -->
+        <section id="jauges" class="content-section">
+            <div class="section-label">
+                <span class="section-icon">💕</span>
+                <span>JAUGES</span>
+            </div>
+            <h2>Jauges</h2>
+            <p>Pour ce qui est des jauges, elles sont au nombre de <strong>6</strong> :</p>
+
+            <img src="./img/jauges.png" alt="Les 6 jauges de l'enclos" style="max-width: 100%; border-radius: 8px; margin-top: 16px; margin-bottom: 24px; display: block; margin-left: auto; margin-right: auto;">
+
+            <p>Chacune avec sa couleur et son utilité. Chaque jauge est divisée en <strong>4 tiers</strong> qui permettent d'augmenter plus ou moins vite la caractéristique correspondante sur les montures. Pour remplir ces jauges, vous aurez besoin de <strong>consommables</strong> qui sont répartis en 4 familles, chacune ayant <strong>5 tiers</strong>. Une fois que les jauges ont du carburant, vous pouvez les activer en cliquant dessus. Vous ne pouvez activer que <strong>2 jauges simultanément</strong>. Lorsqu'une jauge est active, toutes les montures qui sont dans l'enclos profiteront des bienfaits de cette jauge. Chaque tier des jauges permet d'augmenter plus ou moins rapidement la caractéristique correspondante.</p>
+
+            <table class="consommables-table">
+                <thead>
+                    <tr>
+                        <th>Grade</th>
+                        <th>
+                            <div class="consommable-header">
+                                <div class="capture-card-image consommable-img">
+                                    <span class="placeholder-icon">🖼️</span>
+                                </div>
+                                <span>Extrait</span>
+                            </div>
+                        </th>
+                        <th>
+                            <div class="consommable-header">
+                                <div class="capture-card-image consommable-img">
+                                    <span class="placeholder-icon">🖼️</span>
+                                </div>
+                                <span>Philtre</span>
+                            </div>
+                        </th>
+                        <th>
+                            <div class="consommable-header">
+                                <div class="capture-card-image consommable-img">
+                                    <span class="placeholder-icon">🖼️</span>
+                                </div>
+                                <span>Potion</span>
+                            </div>
+                        </th>
+                        <th>
+                            <div class="consommable-header">
+                                <div class="capture-card-image consommable-img">
+                                    <span class="placeholder-icon">🖼️</span>
+                                </div>
+                                <span>Élixir</span>
+                            </div>
+                        </th>
+                    </tr>
+                    <tr class="consommables-desc-row">
+                        <td></td>
+                        <td>Jusqu'à 40 000 (Tier 1)</td>
+                        <td>Jusqu'à 70 000 (Tier 2)</td>
+                        <td>Jusqu'à 90 000 (Tier 3)</td>
+                        <td>Jusqu'à 100 000 (Tier 4)</td>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>1 000 de durabilité</td><td>Minuscule</td><td>Minuscule</td><td>Minuscule</td><td>Minuscule</td></tr>
+                    <tr><td>2 000 de durabilité</td><td>Petit</td><td>Petit</td><td>Petit</td><td>Petit</td></tr>
+                    <tr><td>3 000 de durabilité</td><td>Normal</td><td>Normal</td><td>Normal</td><td>Normal</td></tr>
+                    <tr><td>4 000 de durabilité</td><td>Grand</td><td>Grand</td><td>Grand</td><td>Grand</td></tr>
+                    <tr><td>5 000 de durabilité</td><td>Gigantesque</td><td>Gigantesque</td><td>Gigantesque</td><td>Gigantesque</td></tr>
+                </tbody>
+            </table>
+
+            <p style="margin-top: 24px;">Comme vous l'avez vu sur le tableau, chaque type de consommable permet d'atteindre un palier sur sa jauge, mais cela coûtera évidemment plus cher. Chaque tier, une fois plein, mettra plus ou moins de temps à se vider :</p>
+
+            <ul class="change-list">
+                <li><strong>Tier 1 :</strong> 11 heures et 6 minutes.</li>
+                <li><strong>Tier 2 :</strong> 4 heures et 9 minutes.</li>
+                <li><strong>Tier 3 :</strong> 1 heure et 51 minutes.</li>
+                <li><strong>Tier 4 :</strong> 42 minutes.</li>
+                <li><strong>Total :</strong> 17 heures et 48 minutes.</li>
+            </ul>
+
+            <div class="info-box">
+                <strong>Note :</strong> La jauge descend à la même vitesse qu'il y ait une seule ou 10 montures dans l'enclos.
+            </div>
+        </section>
+
         <!-- Accouplement -->
         <section id="accouplement" class="content-section">
             <div class="section-label">
@@ -395,16 +502,116 @@
                 <span>ACCOUPLEMENT</span>
             </div>
             <h2>Accouplement</h2>
-            <p>Contenu à venir...</p>
+            <p>Maintenant que vous savez comment gérer les jauges de l'enclos, passons à la partie la plus importante du métier : <strong>la reproduction</strong>. Pour permettre à une monture de se reproduire, il faut que ses 3 jauges soient remplits au maximum. Mais il faut d'abord comprendre comment fonctionnent la sérénité et les 3 jauges des montures.</p>
+            <p>Les 3 jauges des montures sont l'endurance, la maturité et l'amour. Pour qu'une monture soit en état de se reproduire, il faut que les 3 soient au maximum, c'est-à-dire à <strong>20 000</strong>. Pour ce faire, il vous suffira d'activer les jauges des enclos qu'il faut en fonction de la sérénité des montures.</p>
+
+            <div class="image-placeholder">
+                <img src="./img/fiche.png" alt="clonage" style="width: 30%; border-radius: 10px; display: block;">
+
+            </div>
+
+            <p style="margin-top: 24px;">La jauge de sérénité va de <strong>-5 000</strong> à <strong>5 000</strong> et est divisée en 3 parties.</p>
+            <ul class="change-list">
+                <li><span class="list-icon">⚡</span> Entre <strong>-5 000</strong> et <strong>-1</strong> : la sérénité négative, qui permet d'augmenter l'endurance.</li>
+                <li><span class="list-icon">💧</span> Entre <strong>-2 000</strong> et <strong>2 000</strong> : la sérénité moyenne, qui permet d'augmenter la maturité.</li>
+                <li><span class="list-icon">❤️</span> Entre <strong>0</strong> et <strong>5 000</strong> : la sérénité positive, qui permet d'augmenter l'amour.</li>
+            </ul>
+            <p>Les deux jauges de l'enclos qui permettent de changer la sérénité sont celle du <strong>caresseur (+)</strong>, qui permet d'augmenter la sérénité, et celle du <strong>baffeur (-)</strong>, qui permet de la baisser. Pour savoir d'un coup d'œil le niveau de sérénité d'une monture, un smiley vous en informera.</p>
+
+            <div class="image-placeholder">
+                <img src="./img/smiley.png" alt="smiley">
+            </div>
+
+            <p style="margin-top: 24px;">Une fois que les 3 jauges de la monture sont au maximum, vous avez fait le plus dur. L'état de votre monture va passer de <strong>fertile</strong> à <strong>féconde</strong>. Pour pouvoir procéder à l'accouplement, il vous faudra 2 montures du même type (2 Dragodindes, 2 Muldos ou 2 Volkornes) mais de <strong>sexe opposé</strong>. Il suffira de cliquer sur l'onglet <strong>« Accouplement »</strong> dans l'interface. Une fois le couple placé, vous verrez apparaître les croisements possibles en bas de l'interface. Une fois que vous aurez procédé à l'accouplement, les 2 parents seront <strong>stériles</strong>, puisque chaque monture ne peut effectuer qu'une seule reproduction.</p>
+
+            <div class="image-placeholder">
+                <img src="./img/reproduction.png" alt="clonage" style="width: 30%; border-radius: 10px; display: block;">
+            </div>
+
+            <div class="info-box">
+                <span class="info-icon">💡</span>
+                <p>L'accouplement se fait <strong>instantanément</strong> : il n'y a pas de temps de gestation.</p>
+            </div>
         </section>
 
-        <!-- Extraction -->
-        <section id="extraction" class="content-section">
+        <!-- Génération cible  -->
+        <section id="generation-cible" class="content-section">
             <div class="section-label">
                 <span class="section-icon">💎</span>
-                <span>EXTRACTION</span>
+                <span>GENERATION CIBLE</span>
             </div>
-            <h2>Extraction</h2>
+            <h2>Génération cible</h2>
+            <p>Quand vous allez accoupler 2 montures, vous aurez des <strong>générations cibles</strong>. Ce sont les résultats possibles qui appartiennent à la génération la plus élevée que vous pouvez obtenir suite à cette reproduction. Par exemple, si vous accouplez une <strong>Dragodinde rousse</strong> (génération 1) avec une <strong>Dragodinde amande</strong> (génération 1), votre génération cible sera la <strong>2</strong>, avec une Dragodinde amande et rousse.</p>
+
+            <div class="image-placeholder">
+                <span class="placeholder-icon">🖼️</span>
+                <p>Image à venir</p>
+            </div>
+
+            <h3>Pourquoi optimiser ce point en particulier ?</h3>
+            <p>Lorsque vous obtenez une monture d'une génération du dessus, vous gagnerez aussi des <strong>génétons</strong> (on y reviendra). Plus vous allez réussir à avoir ces générations cibles, plus vous augmenterez votre <strong>rentabilité</strong>. Pour augmenter les pourcentages d'obtenir ces générations cibles qui est de 30% de base, il y a 2 moyens : augmenter le <strong>niveau des parents</strong> et/ou appliquer des <strong>Optimakina</strong>.</p>
+            <p>Chaque niveau des parents (séparément) augmente de <strong>0.15%</strong> la probabilité d'obtenir la génération cible. Quant à l'<strong>Optimakina</strong>, ce consommable augmente de <strong>10%</strong> la probabilité.</p>
+
+            <div class="calculateur-gen-cible">
+                <h3>Calculateur de génération cible</h3>
+                <div class="calc-inputs">
+                    <div class="calc-field">
+                        <label for="niveau-parent1">Niveau Parent 1</label>
+                        <input type="number" id="niveau-parent1" min="1" max="200" value="1">
+                    </div>
+                    <div class="calc-field">
+                        <label for="niveau-parent2">Niveau Parent 2</label>
+                        <input type="number" id="niveau-parent2" min="1" max="200" value="1">
+                    </div>
+                    <div class="calc-field calc-field-toggle">
+                        <label for="optimakina">Optimakina</label>
+                        <div class="toggle-wrapper">
+                            <input type="checkbox" id="optimakina">
+                            <label for="optimakina" class="toggle-label"></label>
+                        </div>
+                    </div>
+                </div>
+                <div class="calc-result">
+                    <span class="calc-result-label">Probabilité génération cible</span>
+                    <span class="calc-result-value" id="calc-result-percent">0.30%</span>
+                </div>
+            </div>
+
+            <div class="info-box">
+                <span class="info-icon">💡</span>
+                <p>Monter le niveau des montures est assez long, mais augmente largement le pourcentage. À vous de choisir jusqu'où aller ou de faire un compromis entre temps investi et rentabilité.</p>
+            </div>
+
+            <script>
+            (function() {
+                const parent1 = document.getElementById('niveau-parent1');
+                const parent2 = document.getElementById('niveau-parent2');
+                const optimakina = document.getElementById('optimakina');
+                const result = document.getElementById('calc-result-percent');
+
+                function calculate() {
+                    const p1 = Math.min(200, Math.max(1, parseInt(parent1.value) || 1));
+                    const p2 = Math.min(200, Math.max(1, parseInt(parent2.value) || 1));
+                    const opti = optimakina.checked ? 10 : 0;
+                    const total = 30 + (p1 * 0.15) + (p2 * 0.15) + opti;
+                    result.textContent = total.toFixed(2) + '%';
+                }
+
+                parent1.addEventListener('input', calculate);
+                parent2.addEventListener('input', calculate);
+                optimakina.addEventListener('change', calculate);
+                calculate();
+            })();
+            </script>
+        </section>
+
+        <!-- Généalogie  -->
+        <section id="genealogie" class="content-section">
+            <div class="section-label">
+                <span class="section-icon">💎</span>
+                <span>GENEALOGIE</span>
+            </div>
+            <h2>Généalogie</h2>
             <p>Contenu à venir...</p>
         </section>
 
@@ -415,7 +622,60 @@
                 <span>CLONAGE</span>
             </div>
             <h2>Clonage</h2>
-            <p>Contenu à venir...</p>
+            <p>Une fois l'accouplement terminé, vous vous retrouvez avec 2 montures stériles sur les bras. Vous avez donc <strong>4 possibilités</strong> qui s'offrent à vous :</p>
+            <ul class="change-list">
+                <li><span class="list-icon">💰</span> Les vendre en HDV. Elles restent équipables.</li>
+                <li><span class="list-icon">🎒</span> Vous les équiper vous-même si besoin.</li>
+                <li><span class="list-icon">💎</span> Extraire les ressources de la monture (on y reviendra).</li>
+                <li><span class="list-icon">🧬</span> Cloner les montures pour en obtenir une nouvelle fertile (on y reviendra).</li>
+            </ul>
+            <p style="margin-top: 24px;">Commençons par le dernier point : vous y aurez accès dans l'interface d'élevage, sur l'onglet <strong>« Clonage »</strong>. Le clonage consiste à prendre 2 montures stériles pour en créer une nouvelle <strong>fertile</strong>.</p>
+            <p>La nouvelle monture sera <strong>niveau 1</strong>, peu importe le niveau des parents, et aura ses 3 jauges réinitialisées à <strong>0</strong> avec une sérénité aléatoire. Pour le sexe de la nouvelle monture, il sera également aléatoire, à <strong>50/50</strong>. Elle perd également les capacités spéciales des parents.</p>
+
+            <div class="image-placeholder">
+                <img src="./img/clonage.png" alt="clonage" style="width: 40%; border-radius: 10px; display: block;">
+            </div>
+        </section>
+
+        <!-- Extraction -->
+        <section id="extraction" class="content-section">
+            <div class="section-label">
+                <span class="section-icon">💎</span>
+                <span>EXTRACTION</span>
+            </div>
+            <h2>Extraction</h2>
+            <p>Passons à l'extraction. C'est une autre façon d'utiliser les montures stériles, même si cela fonctionne aussi avec des montures fertiles. Chaque type de monture donne une <strong>ressource différente</strong> :</p>
+
+            <div class="extraction-cards">
+                <div class="extraction-card">
+                    <div class="capture-card-image">
+                        <span class="placeholder-icon">🖼️</span>
+                    </div>
+                    <h3>🐉 Dragodindes</h3>
+                    <p>Neurone de dragodinde</p>
+                </div>
+                <div class="extraction-card">
+                    <div class="capture-card-image">
+                        <span class="placeholder-icon">🖼️</span>
+                    </div>
+                    <h3>🦌 Muldos</h3>
+                    <p>Ambre de muldo</p>
+                </div>
+                <div class="extraction-card">
+                    <div class="capture-card-image">
+                        <span class="placeholder-icon">🖼️</span>
+                    </div>
+                    <h3>🦬 Volkornes</h3>
+                    <p>Corne de volkorne</p>
+                </div>
+            </div>
+
+            <p>Plus la génération de la monture extraite est élevée, plus elle donnera de ressources, sur un ratio de <strong>1/1</strong> : vous gagnez autant de ressources que la génération de la monture. Seules les montures de <strong>génération 1</strong> ne donnent rien lors de l'extraction.</p>
+
+            <div class="warning-box">
+                <span class="warning-icon">⚠️</span>
+                <p>Lors de l'extraction d'une monture, celle-ci sera <strong>détruite</strong>.</p>
+            </div>
         </section>
 
         <!-- Généton -->
@@ -425,7 +685,327 @@
                 <span>GÉNÉTON</span>
             </div>
             <h2>Généton</h2>
-            <p>Contenu à venir...</p>
+            <p>Nous voilà à la fin du processus avec les <strong>génétons</strong>. Ce sont des jetons que vous pouvez gagner lors de vos reproductions si vous obtenez une monture <strong>« génération cible »</strong>. Ils sont lié au compte. Ces jetons peuvent s'échanger auprès du PNJ <strong>Eugène Éton</strong> en <strong>[-18,1]</strong> contre différentes ressources.</p>
+
+            <div class="image-placeholder" style="padding: 0; min-height: auto; border-style: solid;">
+                <img src="./img/geneton.png" alt="Récompenses génétons" style="width: 100%; border-radius: 10px; display: block;">
+            </div>
+
+            <p style="margin-top: 24px;">Pour les obtenir en quantité, il faut reproduire des montures qui peuvent donner des générations cibles de <strong>haute génération</strong>. Le calcul des génétons que vous allez gagner prend en compte la génération des parents séparément, que vous additionnez. Par exemple, une monture de <strong>génération 4</strong> avec une de <strong>génération 2</strong> vous donnera <strong>10 génétons</strong>.</p>
+            <p>Cependant, si le bébé n'est pas d'une génération supérieure à toutes les montures présentes dans l'arbre généalogique des parents, vous ne gagnez <strong>aucun généton</strong>. C'est également vrai si le bébé est de la génération cible.</p>
+
+            <table class="geneton-table">
+                <thead>
+                    <tr>
+                        <th>Génération</th>
+                        <th>Génétons obtenus</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>Génération 1</td><td>1 x Généton</td></tr>
+                    <tr><td>Génération 2</td><td>2 x Généton</td></tr>
+                    <tr><td>Génération 3</td><td>4 x Généton</td></tr>
+                    <tr><td>Génération 4</td><td>8 x Généton</td></tr>
+                    <tr><td>Génération 5</td><td>15 x Généton</td></tr>
+                    <tr><td>Génération 6</td><td>30 x Généton</td></tr>
+                    <tr><td>Génération 7</td><td>60 x Généton</td></tr>
+                    <tr><td>Génération 8</td><td>120 x Généton</td></tr>
+                    <tr><td>Génération 9</td><td>250 x Généton</td></tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Leveling Monture -->
+        <section id="leveling" class="content-section">
+            <div class="section-label">
+                <span class="section-icon">📈</span>
+                <span>LEVELING MONTURE</span>
+            </div>
+            <h2>Leveling Monture</h2>
+            <p>Monter le niveau de vos montures avant de les accoupler augmente le pourcentage de génération cible. Chaque niveau donne <strong>+0.15%</strong> par parent, soit <strong>+0.30%</strong> pour les deux. Voici l'XP nécessaire par niveau :</p>
+
+            <table class="geneton-table">
+                <thead>
+                    <tr>
+                        <th>Niveau</th>
+                        <th>XP totale cumulée</th>
+                        <th>Bonus (2 parents)</th>
+                        <th>% sans Opti</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>1</td><td>0</td><td>+0.30%</td><td>30.3%</td></tr>
+                    <tr><td>2</td><td>19</td><td>+0.60%</td><td>30.6%</td></tr>
+                    <tr><td>3</td><td>49</td><td>+0.90%</td><td>30.9%</td></tr>
+                    <tr><td>4</td><td>96</td><td>+1.20%</td><td>31.2%</td></tr>
+                    <tr><td>5</td><td>161</td><td>+1.50%</td><td>31.5%</td></tr>
+                    <tr><td>6</td><td>246</td><td>+1.80%</td><td>31.8%</td></tr>
+                    <tr><td>7</td><td>353</td><td>+2.10%</td><td>32.1%</td></tr>
+                    <tr><td>8</td><td>481</td><td>+2.40%</td><td>32.4%</td></tr>
+                    <tr><td>9</td><td>633</td><td>+2.70%</td><td>32.7%</td></tr>
+                    <tr><td>10</td><td>809</td><td>+3.00%</td><td>33.0%</td></tr>
+                    <tr><td>20</td><td>4 067</td><td>+6.00%</td><td>36.0%</td></tr>
+                    <tr><td>30</td><td>10 457</td><td>+9.00%</td><td>39.0%</td></tr>
+                    <tr><td>40</td><td>20 423</td><td>+12.00%</td><td>42.0%</td></tr>
+                    <tr><td>50</td><td>34 327</td><td>+15.00%</td><td>45.0%</td></tr>
+                    <tr><td>60</td><td>52 486</td><td>+18.00%</td><td>48.0%</td></tr>
+                    <tr><td>70</td><td>75 138</td><td>+21.00%</td><td>51.0%</td></tr>
+                    <tr><td>80</td><td>102 577</td><td>+24.00%</td><td>54.0%</td></tr>
+                    <tr><td>90</td><td>135 009</td><td>+27.00%</td><td>57.0%</td></tr>
+                    <tr><td>100</td><td>172 668</td><td>+30.00%</td><td>60.0%</td></tr>
+                    <tr><td>110</td><td>215 583</td><td>+33.00%</td><td>63.0%</td></tr>
+                    <tr><td>120</td><td>263 686</td><td>+36.00%</td><td>66.0%</td></tr>
+                    <tr><td>130</td><td>317 802</td><td>+39.00%</td><td>69.0%</td></tr>
+                    <tr><td>140</td><td>377 586</td><td>+42.00%</td><td>72.0%</td></tr>
+                    <tr><td>150</td><td>443 944</td><td>+45.00%</td><td>75.0%</td></tr>
+                    <tr><td>160</td><td>515 503</td><td>+48.00%</td><td>78.0%</td></tr>
+                    <tr><td>170</td><td>593 819</td><td>+51.00%</td><td>81.0%</td></tr>
+                    <tr><td>180</td><td>677 706</td><td>+54.00%</td><td>84.0%</td></tr>
+                    <tr><td>190</td><td>768 985</td><td>+57.00%</td><td>87.0%</td></tr>
+                    <tr><td>200</td><td>867 582</td><td>+60.00%</td><td>90.0%</td></tr>
+                </tbody>
+            </table>
+
+            <div class="info-box" style="margin-top: 16px;">
+                <strong>Note :</strong> Les valeurs exactes sont indiquées pour les niveaux connus. Les niveaux intermédiaires sont estimés via la formule <em>3.791 × n^2.329</em>. À niveau 200 sans Optimakina, vous atteignez <strong>90%</strong> de chance de génération cible. Avec l'Optimakina (+10%), vous montez à <strong>100%</strong>.
+            </div>
+        </section>
+
+        <!-- Récap -->
+        <section id="recap" class="content-section">
+            <div class="section-label">
+                <span class="section-icon">⚡</span>
+                <span>RECAP</span>
+            </div>
+            <h2>Récap</h2>
+            <p>Voici le parcours complet pour capturer et reproduire un montilier :</p>
+
+            <ol class="change-list">
+                <li><strong>Capturer</strong> une monture avec un filet de capture.</li>
+                <li>La placer dans un <strong>enclos</strong> (zone non-instanciée).</li>
+                <li>Remplir les <strong>jauges de l'enclos</strong> avec des consommables (Extrait, Philtre, Potion, Élixir) et en activer <strong>2 max</strong> simultanément.</li>
+                <li>Les jauges font monter les <strong>3 jauges de la monture</strong> (endurance, maturité, amour) jusqu'à <strong>20 000</strong> chacune, en fonction de la sérénité.</li>
+                <li>Une fois les 3 jauges au max, la monture passe de <strong>fertile</strong> à <strong>féconde</strong>.</li>
+                <li><strong>Accoupler</strong> 2 montures fécondes — c'est instantané.</li>
+                <li>Les 2 parents deviennent <strong>stériles</strong> après reproduction.</li>
+                <li>Le bébé a <strong>30% de base</strong> de chance d'être la génération cible (augmentable avec le niveau des parents et l'Optimakina).</li>
+                <li>On peut ensuite <strong>extraire</strong> des ressources d'une monture (la détruit) ou la <strong>cloner</strong>.</li>
+            </ol>
+        </section>
+
+        <!-- Croisements Dragodindes -->
+        <section id="croisements" class="content-section">
+            <div class="section-label">
+                <span class="section-icon">🔀</span>
+                <span>CROISEMENTS</span>
+            </div>
+            <h2>Croisements des Dragodindes</h2>
+            <p>Voici l'arbre complet des croisements de dragodindes de la <strong>génération 1 à la génération 10</strong>. Le schéma suit un pattern régulier :</p>
+            <ul class="change-list">
+                <li><span class="list-icon">🔵</span> <strong>Générations impaires</strong> (1, 3, 5, 7, 9) : nouvelles <strong>monocouleurs</strong> obtenues en croisant deux bicolores spécifiques.</li>
+                <li><span class="list-icon">🟣</span> <strong>Générations paires</strong> (2, 4, 6, 8, 10) : nouvelles <strong>bicolores</strong> obtenues en croisant les monocouleurs entre elles.</li>
+            </ul>
+
+            <h3>Génération 1 — Monocouleurs de base</h3>
+            <p>Les 3 dragodindes sauvages capturables :</p>
+            <table class="geneton-table">
+                <thead>
+                    <tr>
+                        <th>Dragodinde</th>
+                        <th>Obtention</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td><strong>Amande</strong></td><td>Capture sauvage</td></tr>
+                    <tr><td><strong>Rousse</strong></td><td>Capture sauvage</td></tr>
+                    <tr><td><strong>Dorée</strong></td><td>Capture sauvage</td></tr>
+                </tbody>
+            </table>
+
+            <h3>Génération 2 — Bicolores de base</h3>
+            <table class="geneton-table">
+                <thead>
+                    <tr>
+                        <th>Parent 1</th>
+                        <th>Parent 2</th>
+                        <th>Résultat</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>Amande</td><td>Rousse</td><td><strong>Amande et Rousse</strong></td></tr>
+                    <tr><td>Amande</td><td>Dorée</td><td><strong>Amande et Dorée</strong></td></tr>
+                    <tr><td>Dorée</td><td>Rousse</td><td><strong>Dorée et Rousse</strong></td></tr>
+                </tbody>
+            </table>
+
+            <h3>Génération 3 — Ébène &amp; Indigo</h3>
+            <table class="geneton-table">
+                <thead>
+                    <tr>
+                        <th>Parent 1</th>
+                        <th>Parent 2</th>
+                        <th>Résultat</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>Amande et Dorée</td><td>Dorée et Rousse</td><td><strong>Ébène</strong></td></tr>
+                    <tr><td>Amande et Dorée</td><td>Amande et Rousse</td><td><strong>Indigo</strong></td></tr>
+                </tbody>
+            </table>
+
+            <h3>Génération 4 — Bicolores avec Ébène / Indigo</h3>
+            <table class="geneton-table">
+                <thead>
+                    <tr>
+                        <th>Parent 1</th>
+                        <th>Parent 2</th>
+                        <th>Résultat</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>Amande</td><td>Ébène</td><td><strong>Amande et Ébène</strong></td></tr>
+                    <tr><td>Amande</td><td>Indigo</td><td><strong>Amande et Indigo</strong></td></tr>
+                    <tr><td>Dorée</td><td>Ébène</td><td><strong>Dorée et Ébène</strong></td></tr>
+                    <tr><td>Dorée</td><td>Indigo</td><td><strong>Dorée et Indigo</strong></td></tr>
+                    <tr><td>Rousse</td><td>Ébène</td><td><strong>Ébène et Rousse</strong></td></tr>
+                    <tr><td>Rousse</td><td>Indigo</td><td><strong>Indigo et Rousse</strong></td></tr>
+                    <tr><td>Ébène</td><td>Indigo</td><td><strong>Ébène et Indigo</strong></td></tr>
+                </tbody>
+            </table>
+
+            <h3>Génération 5 — Pourpre &amp; Orchidée</h3>
+            <table class="geneton-table">
+                <thead>
+                    <tr>
+                        <th>Parent 1</th>
+                        <th>Parent 2</th>
+                        <th>Résultat</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>Ébène et Indigo</td><td>Amande et Rousse</td><td><strong>Pourpre</strong></td></tr>
+                    <tr><td>Ébène et Indigo</td><td>Dorée et Rousse</td><td><strong>Orchidée</strong></td></tr>
+                </tbody>
+            </table>
+
+            <h3>Génération 6 — Bicolores avec Pourpre / Orchidée</h3>
+            <table class="geneton-table">
+                <thead>
+                    <tr>
+                        <th>Parent 1</th>
+                        <th>Parent 2</th>
+                        <th>Résultat</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>Amande</td><td>Pourpre</td><td><strong>Amande et Pourpre</strong></td></tr>
+                    <tr><td>Amande</td><td>Orchidée</td><td><strong>Amande et Orchidée</strong></td></tr>
+                    <tr><td>Dorée</td><td>Pourpre</td><td><strong>Dorée et Pourpre</strong></td></tr>
+                    <tr><td>Dorée</td><td>Orchidée</td><td><strong>Dorée et Orchidée</strong></td></tr>
+                    <tr><td>Rousse</td><td>Pourpre</td><td><strong>Pourpre et Rousse</strong></td></tr>
+                    <tr><td>Rousse</td><td>Orchidée</td><td><strong>Orchidée et Rousse</strong></td></tr>
+                    <tr><td>Ébène</td><td>Pourpre</td><td><strong>Ébène et Pourpre</strong></td></tr>
+                    <tr><td>Ébène</td><td>Orchidée</td><td><strong>Ébène et Orchidée</strong></td></tr>
+                    <tr><td>Indigo</td><td>Pourpre</td><td><strong>Indigo et Pourpre</strong></td></tr>
+                    <tr><td>Indigo</td><td>Orchidée</td><td><strong>Indigo et Orchidée</strong></td></tr>
+                    <tr><td>Pourpre</td><td>Orchidée</td><td><strong>Orchidée et Pourpre</strong></td></tr>
+                </tbody>
+            </table>
+
+            <h3>Génération 7 — Ivoire &amp; Turquoise</h3>
+            <table class="geneton-table">
+                <thead>
+                    <tr>
+                        <th>Parent 1</th>
+                        <th>Parent 2</th>
+                        <th>Résultat</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>Orchidée et Pourpre</td><td>Indigo et Pourpre</td><td><strong>Ivoire</strong></td></tr>
+                    <tr><td>Orchidée et Pourpre</td><td>Ébène et Orchidée</td><td><strong>Turquoise</strong></td></tr>
+                </tbody>
+            </table>
+
+            <h3>Génération 8 — Bicolores avec Ivoire / Turquoise</h3>
+            <table class="geneton-table">
+                <thead>
+                    <tr>
+                        <th>Parent 1</th>
+                        <th>Parent 2</th>
+                        <th>Résultat</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>Amande</td><td>Ivoire</td><td><strong>Amande et Ivoire</strong></td></tr>
+                    <tr><td>Amande</td><td>Turquoise</td><td><strong>Amande et Turquoise</strong></td></tr>
+                    <tr><td>Dorée</td><td>Ivoire</td><td><strong>Dorée et Ivoire</strong></td></tr>
+                    <tr><td>Dorée</td><td>Turquoise</td><td><strong>Dorée et Turquoise</strong></td></tr>
+                    <tr><td>Rousse</td><td>Ivoire</td><td><strong>Ivoire et Rousse</strong></td></tr>
+                    <tr><td>Rousse</td><td>Turquoise</td><td><strong>Turquoise et Rousse</strong></td></tr>
+                    <tr><td>Ébène</td><td>Ivoire</td><td><strong>Ébène et Ivoire</strong></td></tr>
+                    <tr><td>Ébène</td><td>Turquoise</td><td><strong>Ébène et Turquoise</strong></td></tr>
+                    <tr><td>Indigo</td><td>Ivoire</td><td><strong>Indigo et Ivoire</strong></td></tr>
+                    <tr><td>Indigo</td><td>Turquoise</td><td><strong>Indigo et Turquoise</strong></td></tr>
+                    <tr><td>Pourpre</td><td>Ivoire</td><td><strong>Ivoire et Pourpre</strong></td></tr>
+                    <tr><td>Pourpre</td><td>Turquoise</td><td><strong>Turquoise et Pourpre</strong></td></tr>
+                    <tr><td>Orchidée</td><td>Ivoire</td><td><strong>Ivoire et Orchidée</strong></td></tr>
+                    <tr><td>Orchidée</td><td>Turquoise</td><td><strong>Turquoise et Orchidée</strong></td></tr>
+                    <tr><td>Ivoire</td><td>Turquoise</td><td><strong>Ivoire et Turquoise</strong></td></tr>
+                </tbody>
+            </table>
+
+            <h3>Génération 9 — Émeraude &amp; Prune</h3>
+            <table class="geneton-table">
+                <thead>
+                    <tr>
+                        <th>Parent 1</th>
+                        <th>Parent 2</th>
+                        <th>Résultat</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>Ivoire et Turquoise</td><td>Ivoire et Pourpre</td><td><strong>Émeraude</strong></td></tr>
+                    <tr><td>Ivoire et Turquoise</td><td>Turquoise et Orchidée</td><td><strong>Prune</strong></td></tr>
+                </tbody>
+            </table>
+
+            <h3>Génération 10 — Bicolores finales</h3>
+            <table class="geneton-table">
+                <thead>
+                    <tr>
+                        <th>Parent 1</th>
+                        <th>Parent 2</th>
+                        <th>Résultat</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>Amande</td><td>Émeraude</td><td><strong>Amande et Émeraude</strong></td></tr>
+                    <tr><td>Amande</td><td>Prune</td><td><strong>Prune et Amande</strong></td></tr>
+                    <tr><td>Dorée</td><td>Émeraude</td><td><strong>Dorée et Émeraude</strong></td></tr>
+                    <tr><td>Dorée</td><td>Prune</td><td><strong>Prune et Dorée</strong></td></tr>
+                    <tr><td>Rousse</td><td>Émeraude</td><td><strong>Émeraude et Rousse</strong></td></tr>
+                    <tr><td>Rousse</td><td>Prune</td><td><strong>Prune et Rousse</strong></td></tr>
+                    <tr><td>Ébène</td><td>Émeraude</td><td><strong>Ébène et Émeraude</strong></td></tr>
+                    <tr><td>Ébène</td><td>Prune</td><td><strong>Prune et Ébène</strong></td></tr>
+                    <tr><td>Indigo</td><td>Émeraude</td><td><strong>Émeraude et Indigo</strong></td></tr>
+                    <tr><td>Indigo</td><td>Prune</td><td><strong>Prune et Indigo</strong></td></tr>
+                    <tr><td>Pourpre</td><td>Émeraude</td><td><strong>Émeraude et Pourpre</strong></td></tr>
+                    <tr><td>Pourpre</td><td>Prune</td><td><strong>Prune et Pourpre</strong></td></tr>
+                    <tr><td>Orchidée</td><td>Émeraude</td><td><strong>Émeraude et Orchidée</strong></td></tr>
+                    <tr><td>Orchidée</td><td>Prune</td><td><strong>Prune et Orchidée</strong></td></tr>
+                    <tr><td>Ivoire</td><td>Émeraude</td><td><strong>Émeraude et Ivoire</strong></td></tr>
+                    <tr><td>Ivoire</td><td>Prune</td><td><strong>Prune et Ivoire</strong></td></tr>
+                    <tr><td>Turquoise</td><td>Émeraude</td><td><strong>Émeraude et Turquoise</strong></td></tr>
+                    <tr><td>Turquoise</td><td>Prune</td><td><strong>Prune et Turquoise</strong></td></tr>
+                    <tr><td>Émeraude</td><td>Prune</td><td><strong>Prune et Émeraude</strong></td></tr>
+                </tbody>
+            </table>
+
+            <div class="info-box" style="margin-top: 16px;">
+                <span class="info-icon">💡</span>
+                <p><strong>Les 11 monocouleurs</strong> dans l'ordre d'apparition : Amande, Rousse, Dorée (gen 1) → Ébène, Indigo (gen 3) → Pourpre, Orchidée (gen 5) → Ivoire, Turquoise (gen 7) → Émeraude, Prune (gen 9).</p>
+            </div>
         </section>
 
         <!-- Optimisation -->
@@ -435,7 +1015,450 @@
                 <span>OPTIMISATION</span>
             </div>
             <h2>Optimisation</h2>
-            <p>Contenu à venir...</p>
+            <p>Cette section détaille la stratégie optimale pour <strong>maximiser la production de génétons</strong> en grimpant de la génération 1 à la génération 10 le plus efficacement possible. Les calculs sont basés sur les paramètres suivants :</p>
+
+            <table class="geneton-table">
+                <thead>
+                    <tr>
+                        <th>Paramètre</th>
+                        <th>Valeur</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>Enclos disponibles</td><td>6 (10 places chacun = <strong>60 montures</strong> actives)</td></tr>
+                    <tr><td>Étable</td><td><strong>250 places</strong> de stockage, reliée aux 6 enclos</td></tr>
+                    <tr><td>Jauges actives simultanément</td><td>2 maximum</td></tr>
+                    <tr><td>Vitesse de remplissage</td><td>+30 / 10 sec (= 180/min)</td></tr>
+                    <tr><td>Jauges par monture</td><td>3 (endurance, maturité, amour) — 20 000 chacune</td></tr>
+                    <tr><td>Temps pour 1 jauge</td><td>20 000 / 3 = 6 667 sec = <strong>1h51</strong></td></tr>
+                    <tr><td>Rotations nécessaires</td><td>2 (jauge A+B puis C) = <strong>3h42 par cycle</strong></td></tr>
+                    <tr><td>Taux de base gen cible</td><td>30% (sans Optimakina, sans leveling)</td></tr>
+                    <tr><td>Clonage</td><td>2 stériles → 1 fertile (niv 1, jauges 0)</td></tr>
+                </tbody>
+            </table>
+
+            <h3>Le cycle d'élevage</h3>
+            <p>Voici ce qui se passe à chaque cycle de <strong>3h42</strong> avec 60 montures de même génération réparties dans les 6 enclos :</p>
+            <ol class="change-list">
+                <li>Remplir les jauges des 60 montures — <strong>3h42</strong> (2 rotations de 1h51).</li>
+                <li>Accoupler les 30 paires — <strong>30 bébés</strong> + 60 parents stériles.</li>
+                <li>Cloner les 60 parents stériles → <strong>30 clones fertiles</strong> (niveau 1, jauges à 0).</li>
+            </ol>
+
+            <div class="info-box">
+                <span class="info-icon">💡</span>
+                <p><strong>Bilan d'un cycle :</strong> 30 bébés + 30 clones = <strong>60 montures</strong>. Le stock est neutre ! Mais à 30% de succès, ~9 bébés montent en génération et sont <strong>stockés dans l'étable</strong> (250 places), ce qui réduit progressivement le nombre de montures actives dans les enclos.</p>
+            </div>
+
+            <h3>Transition entre générations</h3>
+            <p>À chaque cycle, le pool de la génération en cours perd environ <strong>15%</strong> de ses montures (les bébés qui passent à la génération suivante). Voici l'évolution sur une transition complète :</p>
+
+            <table class="geneton-table">
+                <thead>
+                    <tr>
+                        <th>Cycle</th>
+                        <th>Montures dispo</th>
+                        <th>Paires</th>
+                        <th>Bébés gen+1</th>
+                        <th>Cumul gen+1</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>1</td><td>60</td><td>30</td><td>9</td><td><strong>9</strong></td></tr>
+                    <tr><td>2</td><td>51</td><td>25</td><td>8</td><td><strong>17</strong></td></tr>
+                    <tr><td>3</td><td>43</td><td>21</td><td>6</td><td><strong>23</strong></td></tr>
+                    <tr><td>4</td><td>37</td><td>18</td><td>5</td><td><strong>28</strong></td></tr>
+                    <tr><td>5</td><td>32</td><td>16</td><td>5</td><td><strong>33</strong></td></tr>
+                    <tr><td>6</td><td>27</td><td>13</td><td>4</td><td><strong>37</strong></td></tr>
+                    <tr><td>7</td><td>23</td><td>11</td><td>3</td><td><strong>40</strong></td></tr>
+                    <tr><td>8</td><td>20</td><td>10</td><td>3</td><td><strong>43</strong></td></tr>
+                    <tr><td>9</td><td>17</td><td>8</td><td>2</td><td><strong>45</strong></td></tr>
+                    <tr><td>10</td><td>15</td><td>7</td><td>2</td><td><strong>47</strong></td></tr>
+                    <tr><td>11</td><td>13</td><td>6</td><td>2</td><td><strong>49</strong></td></tr>
+                </tbody>
+            </table>
+
+            <p>Après <strong>~11 cycles (~41h)</strong>, vous accumulez environ <strong>50 montures</strong> de la génération suivante. Le pool de la génération en cours est alors quasi épuisé (~12 montures restantes). C'est le moment de <strong>basculer</strong> : placez vos ~50 nouvelles montures dans les enclos et commencez la transition suivante.</p>
+
+            <div class="warning-box">
+                <span class="warning-icon">⚠️</span>
+                <p><strong>Règle importante :</strong> Pour obtenir des génétons, la génération cible doit être <strong>strictement supérieure</strong> à la plus haute génération dans l'arbre généalogique des deux parents. En pratique : <strong>ne mélangez jamais les générations</strong> dans un même enclos. 1 enclos = 1 seule génération.</p>
+            </div>
+
+            <h3>Le problème : le pool fond</h3>
+            <p>Sans intervention, chaque transition perd ~17% du pool. En partant de 60 montures :</p>
+
+            <table class="geneton-table">
+                <thead>
+                    <tr>
+                        <th>Transition</th>
+                        <th>Pool de départ</th>
+                        <th>Pool obtenu</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>Gen 1 → 2</td><td>60</td><td>~50</td></tr>
+                    <tr><td>Gen 2 → 3</td><td>50</td><td>~42</td></tr>
+                    <tr><td>Gen 3 → 4</td><td>42</td><td>~35</td></tr>
+                    <tr><td>Gen 4 → 5</td><td>35</td><td>~29</td></tr>
+                    <tr><td>Gen 5 → 6</td><td>29</td><td>~24</td></tr>
+                    <tr><td>Gen 6 → 7</td><td>24</td><td>~20</td></tr>
+                    <tr><td>Gen 7 → 8</td><td>20</td><td>~17</td></tr>
+                    <tr><td>Gen 8 → 9</td><td>17</td><td>~14</td></tr>
+                    <tr><td>Gen 9 → 10</td><td>14</td><td>~12</td></tr>
+                </tbody>
+            </table>
+
+            <p>À la fin, vous ne travaillez plus qu'avec <strong>7 paires par cycle</strong> au lieu de 30. C'est beaucoup plus lent et ça produit moins de génétons.</p>
+
+            <h3>L'étable : votre atout stockage</h3>
+            <p>Avec <strong>250 places de stockage</strong> dans l'étable (reliée aux 6 enclos), vous pouvez :</p>
+            <ul class="change-list">
+                <li><span class="list-icon">📦</span> <strong>Stocker les bébés gen+1</strong> au fur et à mesure de leur production, sans encombrer les enclos actifs.</li>
+                <li><span class="list-icon">🔄</span> <strong>Garder des réserves</strong> de montures spécifiques (AeR, DeR, Ébène, Indigo, Pourpre, Orchidée) nécessaires pour les croisements inter-générations plus tard.</li>
+                <li><span class="list-icon">📊</span> <strong>Maximiser les enclos</strong> : les 6 enclos restent dédiés à l'élevage actif pendant que l'étable accumule le stock.</li>
+            </ul>
+
+            <div class="info-box">
+                <span class="info-icon">💡</span>
+                <p><strong>Capacité totale :</strong> 60 places actives (enclos) + 250 places de stockage (étable) = <strong>310 montures</strong> gérables simultanément. C'est largement suffisant pour mener toutes les transitions sans jamais manquer de place.</p>
+            </div>
+
+            <h3>La solution : le farm gen-1 permanent</h3>
+            <p>Pour compenser l'érosion du pool, dédiez <strong>1 enclos en permanence</strong> au farm de génération 1, alimenté par des captures quotidiennes. Les bébés gen-2 produits iront dans l'<strong>étable</strong> en attendant d'être utilisés.</p>
+
+            <table class="geneton-table">
+                <thead>
+                    <tr>
+                        <th>Enclos</th>
+                        <th>Rôle</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>Enclos 1</td><td><strong>Farm gen-1 permanent</strong> (alimenté par captures)</td></tr>
+                    <tr><td>Enclos 2 à 6</td><td><strong>Progression de génération</strong> (pool principal)</td></tr>
+                    <tr><td>Étable (250 places)</td><td><strong>Stockage</strong> : bébés gen+1, réserves inter-gen</td></tr>
+                </tbody>
+            </table>
+
+            <ul class="change-list">
+                <li><span class="list-icon">🎯</span> 1 enclos gen-1 = 10 montures = 5 paires/cycle.</li>
+                <li><span class="list-icon">👶</span> Par cycle : ~1.5 bébé gen-2 (30% de succès) → stockés dans l'étable.</li>
+                <li><span class="list-icon">📉</span> Le pool perd ~1.5 monture/cycle → il faut les remplacer par des captures.</li>
+                <li><span class="list-icon">📊</span> Par jour (~5 cycles) : <strong>~8 à 10 captures</strong> pour maintenir l'enclos plein, et <strong>~7-8 bébés gen-2</strong> produits.</li>
+            </ul>
+
+            <h3>Captures nécessaires</h3>
+            <table class="geneton-table">
+                <thead>
+                    <tr>
+                        <th>Moment</th>
+                        <th>Captures</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>Jour 0 (setup)</td><td><strong>60 montures gen-1</strong> (pour remplir les 6 enclos)</td></tr>
+                    <tr><td>Chaque jour ensuite</td><td><strong>~10 captures/jour</strong> (pour alimenter l'enclos farm gen-1)</td></tr>
+                </tbody>
+            </table>
+
+            <h3>Leveling : est-ce que ça vaut le coup ?</h3>
+            <p>Activer la jauge XP prend <strong>1 des 2 slots actifs</strong>, ce qui ralentit le remplissage des 3 jauges de reproduction. Comparaison :</p>
+
+            <table class="geneton-table">
+                <thead>
+                    <tr>
+                        <th>Stratégie</th>
+                        <th>Cycle</th>
+                        <th>Succès</th>
+                        <th>Cycles pour ~50 gen+1</th>
+                        <th>Temps total</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td><strong>Speed</strong> (pas de XP)</td><td>3h42</td><td>30%</td><td>~11 cycles</td><td><strong>~41h</strong></td></tr>
+                    <tr><td><strong>XP lv63</strong> (3 rotations)</td><td>5h33</td><td>~49%</td><td>~7 cycles</td><td><strong>~39h</strong></td></tr>
+                </tbody>
+            </table>
+
+            <p>Les deux stratégies arrivent quasiment au même résultat pour la transition. Cependant, la stratégie <strong>Speed produit plus de génétons par heure</strong> car elle fait plus d'accouplements dans le même temps. C'est la stratégie recommandée si votre objectif principal est la production de génétons.</p>
+
+            <h3>Plan jour par jour : Gen 1 → Gen 10</h3>
+            <p>Ce plan commence par une <strong>phase d'accumulation de 2 jours</strong> pour constituer un stock massif de gen-2 dans l'étable avant de commencer la progression. Cela permet de maintenir un <strong>pool plus grand à chaque transition</strong> et de produire <strong>plus de génétons</strong> au global. En mode Speed (~5 cycles/jour) :</p>
+
+            <div class="warning-box">
+                <span class="warning-icon">⚠️</span>
+                <p><strong>Règle cruciale :</strong> L'arbre de croisements n'est PAS linéaire. Pour créer certaines montures (gen 5, 6, 8), vous aurez besoin de montures de <strong>générations précédentes</strong>. Gardez toujours les réserves indiquées dans l'étable !</p>
+            </div>
+
+            <h4>Jours 1-2 : Phase d'accumulation (Gen 1 → stockage Gen 2)</h4>
+            <p>Pendant 2 jours, <strong>tous les 6 enclos</strong> sont dédiés au farm gen-1. L'objectif n'est pas de transitionner mais d'<strong>accumuler un maximum de gen-2</strong> dans l'étable.</p>
+            <table class="geneton-table">
+                <thead>
+                    <tr>
+                        <th>Croisement</th>
+                        <th>Résultat</th>
+                        <th>Destination</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>Amande × Rousse</td><td>Amande et Rousse (AeR)</td><td>→ Étable</td></tr>
+                    <tr><td>Amande × Dorée</td><td>Amande et Dorée (AeD)</td><td>→ Étable</td></tr>
+                    <tr><td>Dorée × Rousse</td><td>Dorée et Rousse (DeR)</td><td>→ Étable</td></tr>
+                </tbody>
+            </table>
+            <ul class="change-list">
+                <li><span class="list-icon">📦</span> <strong>~10 cycles sur 2 jours</strong> : le pool gen-1 décline (60→51→43→37→...) mais tous les bébés gen-2 sont stockés dans l'étable.</li>
+                <li><span class="list-icon">🎯</span> <strong>Résultat :</strong> ~50 gen-2 dans l'étable + captures quotidiennes (~10/jour) pour ralentir l'érosion.</li>
+                <li><span class="list-icon">💰</span> <strong>Avantage :</strong> ces 2 jours produisent aussi des génétons (gen cible 2 × ~165 accouplements = ~330 génétons) tout en constituant votre stock.</li>
+            </ul>
+            <p>🔒 <strong>Réserves à garder dans l'étable :</strong> 10 AeR + 10 DeR (pour gen 4→5 plus tard). Le reste servira à remplir les enclos.</p>
+
+            <h4>Jour 3 : Bascule vers Gen 2 + Farm Gen-1 permanent</h4>
+            <p>C'est le moment de <strong>réorganiser les enclos</strong> :</p>
+            <table class="geneton-table">
+                <thead>
+                    <tr>
+                        <th>Enclos</th>
+                        <th>Contenu</th>
+                        <th>Rôle</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>Enclos 1</td><td>10 gen-1 (captures fraîches)</td><td><strong>Farm permanent</strong> → produit des gen-2 en continu</td></tr>
+                    <tr><td>Enclos 2-6</td><td>50 gen-2 (depuis l'étable)</td><td><strong>Progression</strong> → transition gen 2→3</td></tr>
+                </tbody>
+            </table>
+            <p>Le farm gen-1 produit <strong>~1.5 gen-2/cycle</strong> en parallèle, qui viennent compenser l'érosion du pool principal. Capturez <strong>~10 gen-1/jour</strong> pour l'alimenter.</p>
+
+            <h4>Jours 3-5 : Gen 2 → Gen 3</h4>
+            <table class="geneton-table">
+                <thead>
+                    <tr>
+                        <th>Croisement</th>
+                        <th>Résultat</th>
+                        <th>Objectif</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>AeR × AeD</td><td>Ébène</td><td>~25 montures</td></tr>
+                    <tr><td>AeD × DeR</td><td>Indigo</td><td>~25 montures</td></tr>
+                </tbody>
+            </table>
+            <p><strong>Goulot :</strong> les AeD sont nécessaires pour les DEUX croisements. Divisez vos AeD en 2 groupes et alternez les enclos. Le farm gen-1 produit des gen-2 en parallèle qui compensent partiellement l'érosion → pool plus stable.</p>
+            <p>🔒 <strong>Réserves à garder :</strong> 6 Ébène + 6 Indigo (pour gen 5→6).</p>
+
+            <h4>Jours 6-7 : Gen 3 → Gen 4</h4>
+            <table class="geneton-table">
+                <thead>
+                    <tr>
+                        <th>Croisement</th>
+                        <th>Résultat</th>
+                        <th>Objectif</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>Ébène × Indigo</td><td>Ébène et Indigo (ÉeI)</td><td>~40 montures</td></tr>
+                </tbody>
+            </table>
+            <p><strong>Pool :</strong> ~50 gen-3 → ~40 gen-4. Un seul type de croisement, transition rapide. Le pool est plus gros grâce à la phase d'accumulation !</p>
+
+            <h4>Jours 8-10 : Gen 4 → Gen 5 (croisement inter-gen !)</h4>
+            <table class="geneton-table">
+                <thead>
+                    <tr>
+                        <th>Croisement</th>
+                        <th>Résultat</th>
+                        <th>Source parents</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>ÉeI × AeR</td><td>Pourpre</td><td>ÉeI (gen 4) + <strong>AeR réserve étable</strong></td></tr>
+                    <tr><td>ÉeI × DeR</td><td>Orchidée</td><td>ÉeI (gen 4) + <strong>DeR réserve étable</strong></td></tr>
+                </tbody>
+            </table>
+            <p><strong>Attention :</strong> Vous utilisez ici les réserves AeR et DeR stockées depuis le jour 2. Pool : ~40 ÉeI + 20 réserves gen-2 = 60 montures, enclos pleins !</p>
+            <p>🔒 <strong>Réserves à garder :</strong> 4 Pourpre + 4 Orchidée (pour gen 7→8).</p>
+
+            <h4>Jours 11-13 : Gen 5 → Gen 6 (croisement inter-gen !)</h4>
+            <table class="geneton-table">
+                <thead>
+                    <tr>
+                        <th>Croisement</th>
+                        <th>Résultat</th>
+                        <th>Source parents</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>Pourpre × Orchidée</td><td>Orchidée et Pourpre</td><td>Gen 5</td></tr>
+                    <tr><td>Ébène × Orchidée</td><td>Ébène et Orchidée</td><td><strong>Ébène réserve étable</strong> + Orchidée gen 5</td></tr>
+                    <tr><td>Indigo × Pourpre</td><td>Indigo et Pourpre</td><td><strong>Indigo réserve étable</strong> + Pourpre gen 5</td></tr>
+                </tbody>
+            </table>
+            <p><strong>3 croisements différents !</strong> Utilisez les réserves Ébène/Indigo du jour 5. Pool fragmenté entre 3 types → ~3 jours.</p>
+
+            <h4>Jours 14-15 : Gen 6 → Gen 7</h4>
+            <table class="geneton-table">
+                <thead>
+                    <tr>
+                        <th>Croisement</th>
+                        <th>Résultat</th>
+                        <th>Parents nécessaires</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>Indigo et Pourpre × Orchidée et Pourpre</td><td>Ivoire</td><td>Gen 6</td></tr>
+                    <tr><td>Ébène et Orchidée × Orchidée et Pourpre</td><td>Turquoise</td><td>Gen 6</td></tr>
+                </tbody>
+            </table>
+            <p><strong>Pool :</strong> ~30 gen-6 → ~25 gen-7. Transition standard, ~2 jours.</p>
+
+            <h4>Jours 16-18 : Gen 7 → Gen 8 (croisement inter-gen !)</h4>
+            <table class="geneton-table">
+                <thead>
+                    <tr>
+                        <th>Croisement</th>
+                        <th>Résultat</th>
+                        <th>Source parents</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>Ivoire × Turquoise</td><td>Ivoire et Turquoise</td><td>Gen 7</td></tr>
+                    <tr><td>Ivoire × Pourpre</td><td>Ivoire et Pourpre</td><td>Ivoire gen 7 + <strong>Pourpre réserve étable</strong></td></tr>
+                    <tr><td>Turquoise × Orchidée</td><td>Turquoise et Orchidée</td><td>Turquoise gen 7 + <strong>Orchidée réserve étable</strong></td></tr>
+                </tbody>
+            </table>
+            <p><strong>3 croisements différents !</strong> Utilisez les réserves Pourpre/Orchidée du jour 10. Pool : ~25 gen-7 + 8 réserves gen-5 → ~3 jours.</p>
+
+            <h4>Jours 19-20 : Gen 8 → Gen 9</h4>
+            <table class="geneton-table">
+                <thead>
+                    <tr>
+                        <th>Croisement</th>
+                        <th>Résultat</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>Ivoire et Pourpre × Ivoire et Turquoise</td><td>Émeraude</td></tr>
+                    <tr><td>Turquoise et Orchidée × Ivoire et Turquoise</td><td>Prune</td></tr>
+                </tbody>
+            </table>
+            <p><strong>Pool :</strong> ~20 gen-8 → ~17 gen-9. Pool correct pour finir la progression.</p>
+
+            <h4>Jours 21-23 : Gen 9 → Gen 10</h4>
+            <table class="geneton-table">
+                <thead>
+                    <tr>
+                        <th>Croisement</th>
+                        <th>Résultat</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>Émeraude × Prune</td><td>Prune et Émeraude (gen 10)</td></tr>
+                </tbody>
+            </table>
+            <p><strong>Pool :</strong> ~17 gen-9 → vos premières gen 10 ! Un seul croisement, objectif atteint.</p>
+
+            <div class="info-box">
+                <span class="info-icon">💡</span>
+                <p><strong>Total estimé :</strong> environ <strong>3 semaines</strong> de jeu actif (~16-18h/jour) pour grimper de la génération 1 à la génération 10. La phase d'accumulation initiale (+2 jours) est largement compensée par des <strong>pools plus gros à chaque transition</strong>, ce qui produit <strong>plus de génétons</strong> et des transitions plus fluides.</p>
+            </div>
+
+            <h3>Récapitulatif des réserves (étable)</h3>
+            <p>Voici les montures à <strong>impérativement stocker dans l'étable</strong> au fil de la progression :</p>
+            <table class="geneton-table">
+                <thead>
+                    <tr>
+                        <th>Quand stocker</th>
+                        <th>Montures</th>
+                        <th>Quantité</th>
+                        <th>Utilisation</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>Jour 2 (fin accumulation)</td><td>Amande et Rousse</td><td>~10</td><td>Gen 4→5 (→ Pourpre)</td></tr>
+                    <tr><td>Jour 2 (fin accumulation)</td><td>Dorée et Rousse</td><td>~10</td><td>Gen 4→5 (→ Orchidée)</td></tr>
+                    <tr><td>Jour 5 (fin gen 2→3)</td><td>Ébène</td><td>~6</td><td>Gen 5→6 (→ Ébène et Orchidée)</td></tr>
+                    <tr><td>Jour 5 (fin gen 2→3)</td><td>Indigo</td><td>~6</td><td>Gen 5→6 (→ Indigo et Pourpre)</td></tr>
+                    <tr><td>Jour 10 (fin gen 4→5)</td><td>Pourpre</td><td>~4</td><td>Gen 7→8 (→ Ivoire et Pourpre)</td></tr>
+                    <tr><td>Jour 10 (fin gen 4→5)</td><td>Orchidée</td><td>~4</td><td>Gen 7→8 (→ Turquoise et Orchidée)</td></tr>
+                </tbody>
+            </table>
+            <p><strong>Total réserves :</strong> ~40 places dans l'étable (sur 250 disponibles). Le reste sert au stockage courant des bébés gen+1 et au buffer de gen-2 produit par le farm permanent.</p>
+
+            <h3>Production de génétons estimée</h3>
+            <p>Chaque accouplement dont la génération cible est supérieure à la plus haute génération de l'arbre généalogique des parents rapporte des génétons :</p>
+
+            <table class="geneton-table">
+                <thead>
+                    <tr>
+                        <th>Transition</th>
+                        <th>Gen cible</th>
+                        <th>Valeur généton</th>
+                        <th>Accouplements</th>
+                        <th>Génétons</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>Gen 1 → 2 (accumulation)</td><td>2</td><td>2</td><td>~165</td><td><strong>~330</strong></td></tr>
+                    <tr><td>Gen 2 → 3</td><td>3</td><td>4</td><td>~165</td><td><strong>~660</strong></td></tr>
+                    <tr><td>Gen 3 → 4</td><td>4</td><td>8</td><td>~140</td><td><strong>~1 120</strong></td></tr>
+                    <tr><td>Gen 4 → 5</td><td>5</td><td>15</td><td>~120</td><td><strong>~1 800</strong></td></tr>
+                    <tr><td>Gen 5 → 6</td><td>6</td><td>30</td><td>~100</td><td><strong>~3 000</strong></td></tr>
+                    <tr><td>Gen 6 → 7</td><td>7</td><td>60</td><td>~85</td><td><strong>~5 100</strong></td></tr>
+                    <tr><td>Gen 7 → 8</td><td>8</td><td>120</td><td>~70</td><td><strong>~8 400</strong></td></tr>
+                    <tr><td>Gen 8 → 9</td><td>9</td><td>250</td><td>~55</td><td><strong>~13 750</strong></td></tr>
+                </tbody>
+            </table>
+
+            <p><strong>Total estimé sur le cycle complet : ~34 000 génétons</strong> (grâce aux pools plus gros maintenus par la phase d'accumulation + farm permanent). La majorité des génétons vient des dernières transitions grâce à la valeur exponentielle des hautes générations. C'est <strong>~26% de plus</strong> qu'en commençant directement sans accumulation (~27 000).</p>
+
+            <h3>Marche à suivre</h3>
+            <ol class="change-list">
+                <li><strong>Jour 0 :</strong> Capturer ou acheter <strong>60 montures gen-1</strong> (essayez d'avoir ~50/50 mâle/femelle). Les répartir dans les 6 enclos.</li>
+                <li><strong>Jours 1-2 — Phase d'accumulation :</strong> Farmer la gen-1 à fond. Stocker <strong>tous les bébés gen-2 dans l'étable</strong>. Capturer ~10 gen-1/jour pour compenser l'érosion.</li>
+                <li><strong>Jour 3 — Réorganiser :</strong> Passer l'enclos 1 en <strong>farm gen-1 permanent</strong> (10 captures fraîches). Remplir les enclos 2-6 avec les 50 gen-2 de l'étable.</li>
+                <li><strong>Cycle de base :</strong> Activer endurance + maturité (1h51), puis amour + autre (1h51). Accoupler les paires. Cloner les stériles → fertiles.</li>
+                <li><strong>Trier les bébés :</strong> les gen+1 vont dans <strong>l'étable</strong>, les gen en cours restent dans les enclos. Remplir les enclos avec les clones.</li>
+                <li><strong>Penser aux réserves :</strong> À chaque transition, mettre de côté les montures nécessaires aux croisements futurs (voir tableau des réserves ci-dessus).</li>
+                <li><strong>Basculer de génération</strong> quand le pool actuel est épuisé (~11 cycles). Sortir les montures gen+1 de l'étable vers les enclos.</li>
+                <li><strong>Croisements inter-gen (jours 8-10, 11-13, 16-18) :</strong> Sortir les réserves de l'étable pour les mélanger avec la gen en cours dans les enclos.</li>
+                <li><strong>Répéter</strong> jusqu'à la gen 10. Objectif atteint vers le <strong>jour 23</strong>.</li>
+            </ol>
+
+            <div class="warning-box">
+                <span class="warning-icon">⚠️</span>
+                <p><strong>Rappel clonage :</strong> Le clonage consomme <strong>2 montures stériles</strong> pour produire <strong>1 monture fertile</strong> (niveau 1, jauges à 0, sexe aléatoire). Ce n'est pas de la duplication — c'est une conversion 2→1 qui maintient votre stock sans l'augmenter.</p>
+            </div>
+
+            <h3>Chemin optimal vers la Gen 10 (Dragodindes)</h3>
+            <p>Voici le chemin le plus court pour atteindre la génération 10 en minimisant le nombre de croisements différents. Seuls les croisements <strong>nécessaires</strong> à la progression sont listés :</p>
+
+            <table class="geneton-table">
+                <thead>
+                    <tr>
+                        <th>Gen</th>
+                        <th>Croisements nécessaires</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td><strong>1</strong></td><td>Amande, Rousse, Dorée (capture)</td></tr>
+                    <tr><td><strong>2</strong></td><td>Amande et Rousse, Amande et Dorée, Dorée et Rousse</td></tr>
+                    <tr><td><strong>3</strong></td><td>Ébène, Indigo</td></tr>
+                    <tr><td><strong>4</strong></td><td>Ébène et Indigo</td></tr>
+                    <tr><td><strong>5</strong></td><td>Pourpre, Orchidée</td></tr>
+                    <tr><td><strong>6</strong></td><td>Orchidée et Pourpre, Ébène et Orchidée, Indigo et Pourpre</td></tr>
+                    <tr><td><strong>7</strong></td><td>Ivoire, Turquoise</td></tr>
+                    <tr><td><strong>8</strong></td><td>Ivoire et Turquoise, Ivoire et Pourpre, Turquoise et Orchidée</td></tr>
+                    <tr><td><strong>9</strong></td><td>Émeraude, Prune</td></tr>
+                    <tr><td><strong>10</strong></td><td>Prune et Émeraude</td></tr>
+                </tbody>
+            </table>
+
+            <div class="info-box" style="margin-top: 16px;">
+                <span class="info-icon">💡</span>
+                <p><strong>Pourquoi 3 croisements aux gen 6 et 8 ?</strong> Pour créer les monocouleurs de la génération suivante, il faut des bicolores spécifiques. Par exemple, Ivoire nécessite Orchidée et Pourpre × Indigo et Pourpre, et Turquoise nécessite Orchidée et Pourpre × Ébène et Orchidée. Il faut donc produire ces 3 bicolores intermédiaires.</p>
+            </div>
         </section>
 
         <!-- Calculateur -->
